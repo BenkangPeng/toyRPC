@@ -1,4 +1,6 @@
 */**/__pycache__
-cython_test/
 src/cc/functions.cpp
 src/cc/build/
+
+cython_test/*/build/
+cython_test/cpp-callback-python/callback.cpp

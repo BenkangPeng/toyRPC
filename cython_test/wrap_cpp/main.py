@@ -1,0 +1,13 @@
+import rect
+
+x0, y0, x1, y1 = 1, 2, 3, 4
+rect_obj = rect.PyRectangle(x0, y0, x1, y1)
+
+print(rect_obj.get_size())
+print(rect_obj.get_area())
+
+print(dir(rect_obj))
+
+
+from cython_test.prim import primes
+print(primes.primes(10))
